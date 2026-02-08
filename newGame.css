@@ -1,0 +1,709 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+    background-color: black;
+}
+
+body button {
+    cursor: pointer;
+}
+
+.container {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    
+    height: 800px;
+    width: 1400px;
+    background-color: aqua;
+
+
+    
+
+}
+
+.background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.startButton {
+    position: absolute;
+    bottom: 97px;
+    left: 495px;
+    height: 113px;
+    width: 405px;
+    opacity: 0;
+    border: none;
+    cursor: pointer;
+}
+
+.starterScreen{
+    position: absolute;
+    display: grid;
+    grid-template-rows: repeat(2, 200px);
+    grid-template-columns: repeat(3, 1fr);
+    bottom: 30px;
+    height: 350px;
+    width: 80%;
+    gap: 250px;
+    
+
+}
+
+.starterScreen button {
+    display: block;
+    background-size: contain; 
+    background-repeat: no-repeat;
+    background-position: center;
+    height:100%;
+    width:100%;
+    background-color: transparent;
+    color: none;
+    border: none;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Side Bar   */
+
+.sideBar {
+  grid-template-rows: 100px 100px 100px 100px;
+  grid-template-columns: 100px 120px;
+  padding-top: 20px;
+  z-index: 2;
+  position: absolute;
+  top: 0px;
+  left: 0;
+  height: 715px;      
+  background-color: #202020;
+  overflow: hidden;
+  transition: width .3s ease;
+  cursor: pointer;
+  box-shadow: 4px 7px 10px rgba(0, 0, 0, .4);
+}
+
+.sideBar:hover {
+  width: 200px; /* This sets the width when hovered */
+}
+
+@media screen and (min-width: 600px) {
+  .sideBar {
+      width: 100px; /* Sets the width on larger screens */
+  }
+
+  .sideBar:hover {
+      width: 240px; /* Ensures hover effect works on larger screens */
+  }
+}
+  
+  .sideBar button:hover {
+    background:radial-gradient(circle at 94.02% 88.03%, crimson, #54a4ff  100%);
+    transform: scale(1.2); /* Slightly enlarge the button */
+}
+  .sideBar {
+    padding-bottom:4rem;
+    font-family: 'roboto';
+     button {
+      top:10px;
+      border: none;
+      background-color: transparent;
+      position: relative;
+      display:block;
+      width: 100px;
+      height: 40px;
+      margin-left: 20px;
+      transition:all .3s ease;
+      text-decoration: none;
+      color:white;
+      font-family: 'roboto';
+      font-weight: 100;
+      font-size: 1.35em;
+       &:after {
+         content:'';
+         width: 100%;
+         height: 100%;
+         position: absolute;
+         top:0;
+         left:0;
+         border-radius:2px;
+       
+         opacity:0;
+         transition:all .5s ease;
+
+       }
+    }
+    &:hover button:after {
+      opacity:1;
+
+      
+      
+    }
+    img{
+      width:65px;
+      height:65px;
+      position: relative;
+      padding-left: 18px;
+      cursor:pointer;
+      @media screen and(min-width:600px) {
+        width:32px;
+      height:32px;
+  
+      }
+    }
+  }
+  
+
+  /*LEVELS*/
+
+  .asiaButtons {
+    position: relative;
+
+    height:100%;
+    width:100%;
+
+  }
+
+  .asiaButtons button {
+    margin: 0;
+    background-color: transparent;
+    height: 45px;
+    width: 45px;
+    border-radius: 50%; 
+    border: 5px solid gold;
+    animation: flashBorder 1s infinite;
+  }
+
+  @keyframes flashBorder {
+    0%{
+      border-color: gold;
+      height: 45px;
+      width: 45px;
+
+
+    
+      
+    }
+    50%{
+    border: 6px solid red;
+    transform: translate(-2px, -2px); /* right 30px, down 20px */
+      height: 50px;
+      width: 50px;
+    }
+    100%{
+      border-color: gold;
+      height: 45px;
+      width: 45px;
+
+    }
+  }
+
+
+
+  .as1 {
+    position: absolute;
+    top: 473px;
+    left: 332.5px;
+  }
+  .as2 {
+    position: absolute;
+    top: 367px;
+    left: 419px;
+  }
+  .as3 {
+    position: absolute;
+    top: 439px;
+    left: 439px;
+  }
+  .as4 {
+    position: absolute;
+    top: 498px;
+    left: 480px;
+  }
+  .as5 {
+    position: absolute;
+    top: 261px;
+    left: 485px;
+  }
+  .as6 {
+    position: absolute;
+    top: 408px;
+    left: 518px;
+  }
+  .as7 {
+    position: absolute;
+    top: 496px;
+    left: 568px;
+  }
+
+  .as8 {
+    position: absolute;
+    top: 202px;
+    left: 564px;
+  }
+  .as9 {
+    position: absolute;
+    top: 344px;
+    left: 605px;
+  }
+  .as10 {
+    position: absolute;
+    top: 482px;
+    left: 678px;
+  }
+  .as11 {
+    position: absolute;
+    top: 122px;
+    left: 642px;
+  }
+  .as12 {
+    position: absolute;
+    top: 301px;
+    left: 698px;
+  }
+  .as13 {
+    position: absolute;
+    top: 439px;
+    left: 767px;
+  }
+  .as14 {
+    position: absolute;
+    top: 159px;
+    left: 782px;
+  }
+  .as15 {
+    position: absolute;
+    top: 249px;
+    left: 806px;
+  }
+  .as16 {
+    position: absolute;
+    top: 346px;
+    left: 912px;
+  }
+  .as17 {
+    position: absolute;
+    top: 165px;
+    left: 906px;
+  }
+  .as18 {
+    position: absolute;
+    top: 230px;
+    left: 979px;
+  }
+  .as19 {
+    position: absolute;
+    top: 294px;
+    left: 1063px;
+  }
+  .as20 {
+    position: absolute;
+    top: 200px;
+    left: 1125px;
+  }
+  /*Menu Screens */
+
+
+  .menuMenu {
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 95%;
+    top:0;
+    left: 7.2%;
+    background-color: greenyellow;
+    z-index: 1;
+
+  }
+
+  .playerMenu {
+    position: absolute;
+    height: 100%;
+    width: 95%;
+    top:0;
+    left: 7.2%;
+    background-color: red;
+    z-index: 1;   
+
+  }
+
+  .animalsMenu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 2fr 1fr 2fr 1fr;
+    border: 2px solid black;
+    position: absolute;
+    height: 100%;
+    width: 95%;
+    top:0;
+    left: 7.2%;
+    background-color: yellow;
+    z-index: 1;
+
+  }
+
+  .animalsMenu > div {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    border: 2px solid black;
+  
+}
+
+
+
+
+
+.statButtons {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0px;
+  border: 2px solid green;
+}
+
+.statButtons > button {
+  border: 2px solid black;
+  height: 19px;
+}
+  .bagMenu {
+    position: absolute;
+    height: 100%;
+    width: 95%;
+    top:0;
+    left: 7.2%;
+    background-color: purple;
+    z-index: 1;   
+
+  }
+
+
+
+
+
+
+  
+
+
+/*Battle Screen */
+
+.battleScreen {
+  display: absolute;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  height:100%;
+  background-color: green;
+
+
+}
+
+.myAnimal {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  bottom: 410px;
+  left: 180px;
+  background-color: blue;
+}
+
+.myStats {
+  position: absolute;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 300px;
+  height: 100px;
+  bottom: 310px;
+  left: 180px;
+  background-color: red;
+}
+
+.myStats > div {
+  border: 2px solid black;
+}
+
+
+.oppAnimal {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  bottom: 410px;
+  right: 180px;
+  background-color: blue;
+}
+
+.oppStats {
+  position: absolute;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 300px;
+  height: 100px;
+  bottom: 310px;
+  right: 180px;
+  background-color: red;
+}
+
+.oppStats > div {
+    border: 2px solid black;
+}
+
+.battleText {
+  position: absolute;
+  width: 74.15%;
+  height: 45px;
+  bottom: 265px;
+  left: 180px;
+  background-color: aqua;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 300px;
+  grid-template-rows: 1fr 1fr 1fr;
+  position: absolute;
+  width: 74.15%;
+  height: 265px;
+  bottom: 0;
+  left: 180px;
+
+  background-color: yellow;
+}
+
+
+
+
+
+
+.battleButtonF {
+  position: absolute;
+  display: grid;
+  grid-template-columns: 100%;
+  grid-template-rows: 1fr, 1fr, 1fr;
+  bottom: 0;
+  left: 480px;
+  background-color: darkmagenta;
+  width: 52.77%;
+  height: 265px;
+
+  
+}
+
+
+
+
+
+
+
+
+
+
+.bagButtonF {
+
+  position: absolute;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  bottom: 0;
+  left: 480px;
+  background-color: darkmagenta;
+  width: 739px; /* 1/4 = 184.75 */
+  height: 265px; /* 1/2 = 132.5 */
+
+}
+
+/*BACKGROUND */
+.bagButtonF > div {
+  position: relative;
+
+
+  width: 100%;                
+  height: 100%;   
+
+  background-color: transparent;            
+  background-size: contain;   
+  background-repeat: no-repeat; 
+    background-position: center;
+
+}
+
+
+/*NAME BUTTON  */
+.bagButtonF > div > button {
+
+  position: absolute;
+
+  width: 100%;                
+  height: 100%;   
+  background-color: transparent;     
+  z-index: 100;       
+
+
+}
+
+.bagButtonF > div > div {
+
+position: absolute;
+
+  width: 100%;                
+  height: 100%;   
+  background-color: transparent;            
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.animalsButtonF {
+  position: absolute;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  bottom: 0;
+  left: 480px;
+  background-color: darkmagenta;
+  width: 52.77%;
+  height: 265px;
+
+}
+ .bA1 {
+  border: 5px, solid, red;
+ }
+
+
+
+
+
+
+.gameOverScreen {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-color: red;
+  
+}
+
+
+.shopScreen {
+
+  display: flex;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background-color: red;
+
+}
+
+.shopKeeper {
+  position: relative;
+  height: 100%;
+  width: 50%;
+  background-color: blue;
+}
+.shopItems {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  height: 100%;
+  width: 50%;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 2fr 1fr 2fr 1fr;
+  background-color: aqua;
+}
+ 
+.prizeScreen {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  background-color: chocolate;
+
+}
+
+.prizeClaim {
+  background-color: aqua;
+  height: 100px;
+  width: 100px;
+}
+
+
+
+
+
+
+
+#shopItem1 {
+  background-color: red;
+}
+
+
+.bII1 {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 120px;                /* Set width */
+  height: 120px;               /* Set height */
+  background-size: contain;   /* Scale the image to fit */
+  background-repeat: no-repeat; /* Prevent tiling */
+
+      /* Optional: just to see the div borders */
+}
+
+.bIT1 {
+  position: absolute;
+  top:60px;
+  left: 125px;
+  width: 50px;                /* Set width */
+  height: 50px;               /* Set height */
+  border: 1px solid #ccc; 
+  z-index: 3;
+
+}
+
+
+
+
+
+
+
+
+
+
+.hidden {
+    display: none;
+  
+}

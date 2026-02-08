@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="newGame.css">
+    <title>Aniaml Fight</title>
+</head>
+
+
+
+
+<body>
+    <section class="container" id="container">
+
+        <img class="background" id="background" src="startScreen.svg">
+        <button class="startButton" id="startButton">startButton</button>
+
+
+    
+        <div class="starterScreen hidden" id="starterScreen">
+            <button class="pickParrot" id="pickParrot">pickParrot</button> 
+            <button class="pickDog" id="pickDog">pickDog</button>
+            <button class="pickTurtle" id="pickTurtle">pickTurtle</button>
+        </div> 
+   
+    
+    
+     <!---Side Bar-->
+
+    <div class="sideBar hidden" id="sideBar"> 
+
+                <img src="nMenu.svg" alt="Menu Icon">
+                <button>Menu</button>
+
+              
+
+                <img src="nPlayer.svg" alt="Menu Icon">
+                <button>Player</button>
+
+                
+
+                <img src="nAnimals.svg" alt="Menu Icon">
+               <button>Animals</button>
+
+                
+
+                <img src="nBag.svg" alt="Menu Icon">
+                <button>Bag</button>
+    
+            </ul>
+          </nav>
+    </div> 
+    
+
+    <section>
+    <div class="menuMenu hidden" id="menuMenu">
+      <button class="restart" id="restart">Restart</button>
+    </div>
+
+    <div class="playerMenu hidden" id="playerMenu"></div>
+
+    <div class="animalsMenu hidden" id="animalsMenu">
+      <button class="displayAnimal1" id="displayAnimal1"></button>
+      <button class="displayAnimal2" id="displayAnimal2"></button>
+      <button class="displayAnimal3" id="displayAnimal3"></button>
+
+      <div class="textAnimal1" id="textAnimal1">
+        <div class="animalConditions1" id="animalConditions1"></div>
+        <div class="animalStats1" id="animalStats1"></div>
+          <div class="statButtons" id="statButtons">
+            <button class="str1" id="str1">+Str</button>
+            <button class="def1" id="def1">+Def</button>
+            <button class="end1" id="end1">+End</button>
+            <button class="agi1" id="agi1">+Agi</button>
+          </div>
+        
+      </div>
+      <div class="textAnimal2" id="textAnimal2">
+        <div class="animalConditions2" id="animalConditions2"></div>
+        <div class="animalStats2" id="animalStats2"></div>
+          <div class="statButtons" id="statButtons">
+            <button class="str2" id="str2">+Str</button>
+            <button class="def2" id="def2">+Def</button>
+            <button class="end2" id="end2">+End</button>
+            <button class="agi2" id="agi2">+Agi</button>
+          </div>
+        
+      </div> 
+      <div class="textAnimal3" id="textAnimal3">
+        <div class="animalConditions3" id="animalConditions3"></div>
+        <div class="animalStats3" id="animalStats3"></div>
+          <div class="statButtons" id="statButtons">
+            <button class="str3" id="str3">+Str</button>
+            <button class="def3" id="def3">+Def</button>
+            <button class="end3" id="end3">+End</button>
+            <button class="agi3" id="agi3">+Agi</button>
+          </div>
+        
+      </div>
+
+      <button class="displayAnimal4" id="displayAnimal4"></button>
+      <button class="displayAnimal5" id="displayAnimal5"></button>
+      <button class="displayAnimal6" id="displayAnimal6"></button>
+
+      <div class="textAnimal4" id="textAnimal4">
+        <div class="animalConditions4" id="animalConditions4"></div>
+        <div class="animalStats4" id="animalStats4"></div>
+          <div class="statButtons" id="statButtons">
+            <button class="str4" id="str4">+Str</button>
+            <button class="def4" id="def4">+Def</button>
+            <button class="end4" id="end4">+End</button>
+            <button class="agi4" id="agi4">+Agi</button>
+          </div>
+        
+      </div>
+      <div class="textAnimal5" id="textAnimal5">
+        <div class="animalConditions5" id="animalConditions5"></div>
+        <div class="animalStats5" id="animalStats5"></div>
+          <div class="statButtons" id="statButtons">
+            <button class="tr5" id="str5">+Str</button>
+            <button class="def5" id="def5">+Def</button>
+            <button class="end5" id="end5">+End</button>
+            <button class="agi5" id="agi5">+Agi</button>
+          </div>
+        
+      </div>
+      <div class="textAnimal6" id="textAnimal6">
+        <div class="animalConditions6" id="animalConditions6"></div>
+        <div class="animalStats6" id="animalStats6"></div>
+          <div class="statButtons" id="statButtons">
+            <button class="str6" id="str6">+Str</button>
+            <button class="def6" id="def6">+Def</button>
+            <button class="end6" id="end6">+End</button>
+            <button class="agi6" id="agi6">+Agi</button>
+          </div>
+        
+      </div>
+    </div>
+
+
+
+    <div class="bagMenu hidden" id="bagMenu"></div>
+    </section>
+    
+<!--LEVEL BUTTONS-->
+
+    <div class="asiaButtons hidden" id="asiaButtons">
+      <button class="as1 hidden" id="as1">1</button>
+      <button class="as2 hidden" id="as2">2</button>
+      <button class="as3 hidden" id="as3">3</button>
+      <button class="as4 hidden" id="as4">4</button>
+      <button class="as5 hidden" id="as5">5</button>
+      <button class="as6 hidden" id="as6">6</button>
+      <button class="as7 hidden" id="as7">7</button>
+      <button class="as8 hidden" id="as8">8</button>
+      <button class="as9 hidden" id="as9">9</button>
+      <button class="as10 hidden" id="as10">10</button>
+      <button class="as11 hidden" id="as11">11</button>
+      <button class="as12 hidden" id="as12">12</button>
+      <button class="as13 hidden" id="as13">13</button>
+      <button class="as14 hidden" id="as14">14</button>
+      <button class="as15 hidden" id="as15">15</button>
+      <button class="as16 hidden" id="as16">16</button>
+      <button class="as17 hidden" id="as17">17</button>
+      <button class="as18 hidden" id="as18">18</button>
+      <button class="as19 hidden" id="as19">19</button>
+      <button class="as20 hidden" id="as20">20</button>
+    </div>
+
+
+
+    <!--BATTLE SCREEN-->
+    <div class="battleScreen hidden" id="battleScreen">
+
+      <div class="myAnimal" id="myAnimal"></div>
+      <div class="myStats" id="myStats">
+        <div class="myStats1" id="myStats1"></div>
+        <div class="myStats2" id="myStats2"></div>
+      </div> 
+
+      <div class="oppAnimal" id="oppAnimal"></div>
+      <div class="oppStats" id="oppStats">
+        <div class="oppStats1" id="oppStats1"></div>
+        <div class="oppStats2" id="oppStats2"></div>
+      </div>
+      <div class="battleText" id="battleText"></div>
+
+
+      <!--BATTLE CONTROLS!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!-->
+      <div class="controls" id="controls">
+        <button class="battleButton" id="battleButton">Battle!</button>
+        <button class="bagButton" id="bagButton">Bag</button>
+        <button class="animalButton" id="animalButton">Animals</button>
+      </div>
+      <div class="battleButtonF hidden" id="battleButtonF">
+        <button class="myAttack1" id="myAttack1"></button>
+        <button class="myAttack2" id="myAttack2"></button>
+        <button class="myAttack3" id="myAttack3"></button>
+      </div>
+      
+      <div class="bagButtonF hidden" id="bagButtonF">
+
+
+        <!--BAG BACKGROUND/ BAG BUTTON/ BAG TEXT-->
+        <div class="bBG1" id="bBG1">
+          <button class="bB1" id="bB1"></button>
+          <div class="bT1" id="bT1"></div>
+        </div>
+        
+        <div class="bBG2" id="bBG2">
+          <button class="bB2" id="bB2"></button>
+          <div class="bT2" id="bT2"></div>
+        </div>
+
+        <div class="bBG3" id="bBG3">
+          <button class="bB3" id="bB3"></button>
+          <div class="bT3" id="bT3"></div>
+        </div>
+
+        <div class="bBG4" id="bBG4">
+          <button class="bB4" id="bB4"></button>
+          <div class="bT4" id="bT4"></div>
+        </div>
+
+        <div class="bBG5" id="bBG5">
+          <button class="bB5" id="bB5"></button>
+          <div class="bT5" id="bT5"></div>
+        </div>
+
+        <div class="bBG6" id="bBG6">
+          <button class="bB6" id="bB6"></button>
+          <div class="bT6" id="bT6"></div>
+        </div>
+
+      </div>
+      
+      <div class="animalsButtonF hidden" id="animalsButtonF">
+        <button class=" bA1" id="bA1"></button>
+        <button class=" bA2" id="bA2"></button>
+        <button class=" bA3" id="bA3"></button>
+        <button class=" bA4" id="bA4"></button>
+        <button class=" bA5" id="bA5"></button>
+        <button class=" bA6" id="bA6"></button>
+
+      </div>
+
+    </div>
+
+      <div class="gameOverScreen hidden" id="gameOverScreen">GameOver!!!</div>
+
+      <!--SHOP SCREEN       !!!!!!!!!!!!!!!!!-->
+
+      <div class="shopScreen hidden" id="shopScreen">
+
+        <div class="shopKeeper" id="shopKeeper"></div>
+        
+        <div class="shopItems" id="shopItems">
+          <button class="shopItem1" id="shopItem1">1</button>
+          <button class="shopItem2" id="shopItem2">2</button>
+          <button class="shopItem3" id="shopItem3">3</button>
+          <div class="shopItemText1" id="shopItemText1"></div>
+          <div class="shopItemText2" id="shopItemText2"></div> 
+          <div class="shopItemText3" id="shopItemText3"></div>
+          <button class="shopItem4" id="shopItem4">4</button>
+          <button class="shopItem5" id="shopItem5">5</button>
+          <button class="shopItem6" id="shopItem6">6</button>
+          <div class="shopItemText4" id="shopItemText4"></div>
+          <div class="shopItemText5" id="shopItemText5"></div>
+          <div class="shopItemText6" id="shopItemText6"></div>
+        </div>
+      </div>
+
+      <div class="prizeScreen hidden" id="prizeScreen">
+        <button class="prizeButton" id="prizeButton">Claim</button>
+      </div>
+
+      
+
+    </section>  
+ 
+
+
+<script src="newGame.js"></script>
+</body>
+</html>
